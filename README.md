@@ -16,6 +16,17 @@ PowerShell (recommended):
 python -m http.server 8000
 # then open http://localhost:8000 in your browser
 ```
+SCREENSHOTS:-
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a80acfee-e78b-4c84-94fb-8315bd1b0bbc" />
+
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3959d459-9b1c-4a09-bbee-91cf6f080bd0" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8d9ef0f3-5fc5-45d3-8427-2402664759c8" />
+
+
+
 
 Notes
 - Posts you create are stored in localStorage under key `um_posts` and comments under `comments_<postId>`.
