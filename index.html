@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Unified Mentors — Blog</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo="> <!-- tiny placeholder -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Unified Mentors</a>
+      <nav class="nav">
+        <button id="new-post-btn" class="btn btn-outline">New Post</button>
+        <button id="toggle-theme" class="btn">🌙</button>
+      </nav>
+    </div>
+    <div class="hero container">
+      <h1>Thoughts, tutorials and updates</h1>
+      <p class="lead">A small, fast static blog built with HTML/CSS/JS. Search posts, filter by tags, create posts locally, and leave comments (stored in your browser).</p>
+      <div class="search-row">
+        <input id="search" type="search" placeholder="Search posts..." />
+        <select id="tag-filter">
+          <option value="">All tags</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="tag-list" class="tags"></section>
+
+    <section id="posts" class="posts-grid" aria-live="polite"></section>
+
+    <nav id="pagination" class="pagination" aria-label="Pagination"></nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Made with ❤️ — open, lightweight, and local-first.</p>
+    </div>
+  </footer>
+
+  <!-- Post modal -->
+  <div id="post-modal" class="modal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" id="close-modal">✕</button>
+      <article id="modal-content"></article>
+      <section id="comments-section">
+        <h3>Comments</h3>
+        <div id="comments"></div>
+        <form id="comment-form">
+          <input id="comment-author" placeholder="Your name" required />
+          <textarea id="comment-text" placeholder="Leave a comment" required></textarea>
+          <button class="btn">Post comment</button>
+        </form>
+      </section>
+    </div>
+  </div>
+
+  <!-- New post modal -->
+  <div id="new-post-modal" class="modal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" id="close-new-post">✕</button>
+      <h2>Create a new post (local only)</h2>
+      <form id="new-post-form">
+        <label>Title<input id="post-title" required /></label>
+        <label>Excerpt<textarea id="post-excerpt" rows="2" required></textarea></label>
+        <label>Content<textarea id="post-content" rows="8" required></textarea></label>
+        <label>Tags (comma separated)<input id="post-tags" /></label>
+        <button class="btn">Create post</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
